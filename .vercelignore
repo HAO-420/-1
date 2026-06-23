@@ -1,0 +1,5 @@
+.agents/
+.git/
+.vercel/
+*.docx
+*.log
