@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/pet-health-mvp-prototype.html"
+    }
+  ]
+}

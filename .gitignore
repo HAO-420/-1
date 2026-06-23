@@ -1,0 +1,5 @@
+.agents/
+.vercel/
+node_modules/
+dist/
+*.log
